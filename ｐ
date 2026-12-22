@@ -1,0 +1,6 @@
+THE_FEEDING_PROJECT/
+│
+├── main.py
+├── food_database.py
+├── foods.csv
+└── README.md
